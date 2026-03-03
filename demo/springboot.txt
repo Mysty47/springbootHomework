@@ -1,0 +1,27 @@
+1. Настройка на Maven:
+- В проекта е използван Maven като build tool.
+- Файлът pom.xml съдържа зависимостите за Spring Boot, Spring Web, Spring Data JPA, H2 база и JUnit 5 за unit тестове.
+- Линтерът Checkstyle е добавен като plugin в pom.xml и се стартира преди build.
+- Unit тестовете се стартират автоматично след build чрез Maven Surefire plugin.
+- (Виж pom.xml редове 20-80 за dependencies и редове 100-120 за plugins)
+
+2. Кода по Spring Boot:
+- Създадох домейн обект Student (src/main/java/.../model/Student.java, ред 5-25)
+- Създадох Spring Data JPA repository интерфейс StudentRepository.java (ред 5-15)
+- Контролерът StudentController.java управлява CRUD операциите (ред 10-80)
+- Използвано е dependency injection за StudentRepository в StudentController чрез @Autowired (ред 12)
+
+3. Конфигуриране на unit tests:
+- Тестовете се намират в src/test/java/.../StudentControllerTest.java
+- Използван е @SpringBootTest за интеграционни тестове
+- Използвани са mockMvc за тест на HTTP заявки (ред 20-50)
+- Maven Surefire plugin в pom.xml автоматично стартира тестовете след build
+
+4. Test Coverage:
+- Използван е JaCoCo plugin за измерване на coverage (редове 130-150 в pom.xml)
+- Coverage е достигнат 100% за StudentController
+
+5. Linter:
+- Използван е Checkstyle plugin в Maven
+- Преди build, Maven стартира Checkstyle
+- Линтерът отчете няколко предупреждения, които са оправени (редове 160-180 в pom.xml)

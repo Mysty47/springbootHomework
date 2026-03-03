@@ -1,0 +1,18 @@
+Какво научих:
+- Научих как да създам Spring Boot проект с Maven.
+- Разбрах как се конфигурира linter, unit тестове и test coverage.
+- Видях как dependency injection улеснява използването на repository в контролер.
+
+Кое беше най-трудно:
+- Настройката на JaCoCo за 100% coverage.
+- Интеграцията на Checkstyle да се стартира автоматично преди build.
+
+Кое може да се подобри:
+- Може да се добавят повече unit тестове за edge cases.
+- Frontend интерфейс за CRUD може да е по-удобен от curl команди.
+
+Dependency Injection пример:
+- Файл: StudentController.java
+- Ред: 12
+@Autowired
+private StudentRepository studentRepository;
